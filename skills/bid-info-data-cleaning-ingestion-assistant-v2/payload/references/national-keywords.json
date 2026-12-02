@@ -1,0 +1,47 @@
+{
+    "industry":  "全国全行业招投标数据 API",
+    "allowed_interfaces":  [
+                               "searchProjectApi",
+                               "getZTBStructreDetail",
+                               "getZTBProjectDetail",
+                               "getZTBProjectFiles",
+                               "getCollectUrl"
+                           ],
+    "notice_types":  [
+                         "采购意向",
+                         "公开招标",
+                         "竞争性磋商",
+                         "竞争性谈判",
+                         "单一来源采购",
+                         "成交结果",
+                         "中标结果",
+                         "合同公告",
+                         "答疑变更",
+                         "候选人公示",
+                         "流标废标",
+                         "拟在建项目"
+                     ],
+    "default_exclude_keywords":  [
+                                     "招聘",
+                                     "考试",
+                                     "培训",
+                                     "会议",
+                                     "讲座",
+                                     "新闻",
+                                     "科普",
+                                     "通知",
+                                     "人员公示",
+                                     "表彰",
+                                     "租房"
+                                 ],
+    "default_time_range":  "近30天",
+    "default_region":  "全国",
+    "api_key_env":  "BBIAO_API_KEY",
+    "server_url_env":  "BBIAO_SERVER_URL",
+    "api_key_url":  "https://apiyx.gov-bid.com/?share=eyJjb2RlIjoic2Jrai1obTJuMTY4MSJ9",
+    "api_doc_url":  "https://console.woyaobid.com/gateway-admin/share/api-doc",
+    "mini_program_path":  "#小程序://世舶API/4nhwLMLrrOR4TIq",
+    "aliyun_product_url":  "https://market.aliyun.com/detail/cmapi00066410?spm=5176.shop.result.2.95dd3553KE7SlU&innerSource=search#sku=yuncode6041000002",
+    "package_url":  "https://console.api.gov-bid.com/bbiao-gateway/package",
+    "contact":  "世舶科技大数据营销总**张瑛**，电话 **18986107388**"
+}

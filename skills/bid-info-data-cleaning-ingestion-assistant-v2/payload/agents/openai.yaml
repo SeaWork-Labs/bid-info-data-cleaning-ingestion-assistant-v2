@@ -1,0 +1,4 @@
+interface:
+  display_name: "标讯数据查询与清洗入库"
+  short_description: "标讯数据查询、清洗、去噪、字段标准化与入库"
+  default_prompt: "使用 $shibo-ztb-data-cleaning 检索标讯数据并完成清洗、去噪、字段标准化与附件来源入库。"
